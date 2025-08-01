@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Redirecting...</title>
+  <script>
+    const hash = window.location.hash.substring(1);
+    const params = new URLSearchParams(hash);
+    const token = params.get("access_token");
+
+    if (token) {
+      document.body.innerText = "Access token: " + token;
+    } else {
+      document.body.innerText = "No token found.";
+    }
+  </script>
+</head>
+<body>
+  Redirecting...
+</body>
+</html>
